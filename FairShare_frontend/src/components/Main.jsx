@@ -1,8 +1,13 @@
 export default function Main() {
+
+    function handleSubmit(formData) {
+        const question = formData.get('question')
+    }
     return (
         <div className="flex flex-col items-center pt-20 px-4">
 
             <form
+                action={handleSubmit}
                 className="flex flex-row gap-4 justify-center"
             >
                 <input
