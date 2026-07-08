@@ -1,0 +1,92 @@
+[
+  {
+    "jurisdiction": "BC",
+    "jurisdiction_level": "provincial",
+    "category": "Education",
+    "subcategory": "K-12 Education",
+    "amount_cad": 850000000000,
+    "fiscal_year": "2024/25",
+    "source_document": "BC Budget 2024"
+  },
+  {
+    "jurisdiction": "BC",
+    "jurisdiction_level": "provincial",
+    "category": "Education",
+    "subcategory": "Post-Secondary",
+    "amount_cad": 650000000000,
+    "fiscal_year": "2024/25",
+    "source_document": "BC Budget 2024"
+  },
+  {
+    "jurisdiction": "BC",
+    "jurisdiction_level": "provincial",
+    "category": "Healthcare",
+    "subcategory": "Hospital Services",
+    "amount_cad": 2800000000000,
+    "fiscal_year": "2024/25",
+    "source_document": "BC Budget 2024"
+  },
+  {
+    "jurisdiction": "BC",
+    "jurisdiction_level": "provincial",
+    "category": "Healthcare",
+    "subcategory": "Mental Health",
+    "amount_cad": 450000000000,
+    "fiscal_year": "2024/25",
+    "source_document": "BC Budget 2024"
+  },
+  {
+    "jurisdiction": "BC",
+    "jurisdiction_level": "provincial",
+    "category": "Housing",
+    "subcategory": "Affordable Housing",
+    "amount_cad": 180000000000,
+    "fiscal_year": "2024/25",
+    "source_document": "BC Budget 2024"
+  },
+  {
+    "jurisdiction": "BC",
+    "jurisdiction_level": "provincial",
+    "category": "Transportation",
+    "subcategory": "Public Transit",
+    "amount_cad": 320000000000,
+    "fiscal_year": "2024/25",
+    "source_document": "BC Budget 2024"
+  },
+  {
+    "jurisdiction": "BC",
+    "jurisdiction_level": "provincial",
+    "category": "Social Services",
+    "subcategory": "Income Assistance",
+    "amount_cad": 280000000000,
+    "fiscal_year": "2024/25",
+    "source_document": "BC Budget 2024"
+  },
+  {
+    "jurisdiction": "BC",
+    "jurisdiction_level": "provincial",
+    "category": "Environment",
+    "subcategory": "Climate Action",
+    "amount_cad": 120000000000,
+    "fiscal_year": "2024/25",
+    "source_document": "BC Budget 2024"
+  },
+  {
+    "jurisdiction": "BC",
+    "jurisdiction_level": "provincial",
+    "category": "Public Safety",
+    "subcategory": "Policing",
+    "amount_cad": 95000000000,
+    "fiscal_year": "2024/25",
+    "source_document": "BC Budget 2024"
+  },
+  {
+    "jurisdiction": "BC",
+    "jurisdiction_level": "provincial",
+    "category": "Childcare",
+    "subcategory": "Universal Childcare",
+    "amount_cad": 140000000000,
+    "fiscal_year": "2024/25",
+    "source_document": "BC Budget 2024"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Elementary School Teacher",
+    "noc_code": "41221",
+    "avg_salary_annual": 7200000,
+    "median_salary_annual": 6900000,
+    "jurisdiction": "BC",
+    "source": "Statistics Canada",
+    "year": 2024,
+    "employment_count": 24500
+  },
+  {
+    "title": "Secondary School Teacher",
+    "noc_code": "41220",
+    "avg_salary_annual": 7800000,
+    "median_salary_annual": 7500000,
+    "jurisdiction": "BC",
+    "source": "Statistics Canada",
+    "year": 2024,
+    "employment_count": 18200
+  },
+  {
+    "title": "Registered Nurse",
+    "noc_code": "31301",
+    "avg_salary_annual": 8500000,
+    "median_salary_annual": 8200000,
+    "jurisdiction": "BC",
+    "source": "Statistics Canada",
+    "year": 2024,
+    "employment_count": 52000
+  },
+  {
+    "title": "Family Physician",
+    "noc_code": "31102",
+    "avg_salary_annual": 28000000,
+    "median_salary_annual": 25000000,
+    "jurisdiction": "BC",
+    "source": "Statistics Canada",
+    "year": 2024,
+    "employment_count": 6200
+  },
+  {
+    "title": "Police Officer",
+    "noc_code": "42100",
+    "avg_salary_annual": 9500000,
+    "median_salary_annual": 9000000,
+    "jurisdiction": "BC",
+    "source": "Statistics Canada",
+    "year": 2024,
+    "employment_count": 9800
+  },
+  {
+    "title": "Firefighter",
+    "noc_code": "42101",
+    "avg_salary_annual": 8800000,
+    "median_salary_annual": 8500000,
+    "jurisdiction": "BC",
+    "source": "Statistics Canada",
+    "year": 2024,
+    "employment_count": 4200
+  },
+  {
+    "title": "Software Developer",
+    "noc_code": "21232",
+    "avg_salary_annual": 9500000,
+    "median_salary_annual": 9000000,
+    "jurisdiction": "BC",
+    "source": "Statistics Canada",
+    "year": 2024,
+    "employment_count": 35000
+  },
+  {
+    "title": "Retail Salesperson",
+    "noc_code": "64100",
+    "avg_salary_annual": 3200000,
+    "median_salary_annual": 3000000,
+    "jurisdiction": "BC",
+    "source": "Statistics Canada",
+    "year": 2024,
+    "employment_count": 125000
+  },
+  {
+    "title": "Food Counter Attendant",
+    "noc_code": "65201",
+    "avg_salary_annual": 2800000,
+    "median_salary_annual": 2700000,
+    "jurisdiction": "BC",
+    "source": "Statistics Canada",
+    "year": 2024,
+    "employment_count": 85000
+  },
+  {
+    "title": "Construction Labourer",
+    "noc_code": "75110",
+    "avg_salary_annual": 4500000,
+    "median_salary_annual": 4200000,
+    "jurisdiction": "BC",
+    "source": "Statistics Canada",
+    "year": 2024,
+    "employment_count": 42000
+  },
+  {
+    "title": "Social Worker",
+    "noc_code": "41300",
+    "avg_salary_annual": 7000000,
+    "median_salary_annual": 6800000,
+    "jurisdiction": "BC",
+    "source": "Statistics Canada",
+    "year": 2024,
+    "employment_count": 12500
+  },
+  {
+    "title": "Paramedic",
+    "noc_code": "32102",
+    "avg_salary_annual": 7500000,
+    "median_salary_annual": 7200000,
+    "jurisdiction": "BC",
+    "source": "Statistics Canada",
+    "year": 2024,
+    "employment_count": 4800
+  }
+]

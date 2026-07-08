@@ -1,0 +1,20 @@
+{
+  "name": "fairshare",
+  "private": true,
+  "workspaces": [
+    "FairShare_frontend",
+    "backend",
+    "data-pipeline"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "npm -w FairShare_frontend run dev",
+    "dev:backend": "npm -w backend run dev",
+    "dev:pipeline": "npm -w data-pipeline run dev",
+    "db:migrate": "npm -w backend run migrate",
+    "db:seed": "npm -w data-pipeline run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

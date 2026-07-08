@@ -1,0 +1,122 @@
+[
+  {
+    "external_id": "elon-musk",
+    "name": "Elon Musk",
+    "net_worth_usd": 241000000000,
+    "country": "United States",
+    "industry": "Automotive, Space",
+    "company": "Tesla, SpaceX",
+    "rank": 1,
+    "year": 2024
+  },
+  {
+    "external_id": "jeff-bezos",
+    "name": "Jeff Bezos",
+    "net_worth_usd": 200000000000,
+    "country": "United States",
+    "industry": "E-Commerce",
+    "company": "Amazon",
+    "rank": 2,
+    "year": 2024
+  },
+  {
+    "external_id": "bernard-arnault",
+    "name": "Bernard Arnault",
+    "net_worth_usd": 186000000000,
+    "country": "France",
+    "industry": "Luxury Goods",
+    "company": "LVMH",
+    "rank": 3,
+    "year": 2024
+  },
+  {
+    "external_id": "mark-zuckerberg",
+    "name": "Mark Zuckerberg",
+    "net_worth_usd": 177000000000,
+    "country": "United States",
+    "industry": "Technology",
+    "company": "Meta",
+    "rank": 4,
+    "year": 2024
+  },
+  {
+    "external_id": "larry-ellison",
+    "name": "Larry Ellison",
+    "net_worth_usd": 141000000000,
+    "country": "United States",
+    "industry": "Technology",
+    "company": "Oracle",
+    "rank": 5,
+    "year": 2024
+  },
+  {
+    "external_id": "warren-buffett",
+    "name": "Warren Buffett",
+    "net_worth_usd": 133000000000,
+    "country": "United States",
+    "industry": "Finance",
+    "company": "Berkshire Hathaway",
+    "rank": 6,
+    "year": 2024
+  },
+  {
+    "external_id": "bill-gates",
+    "name": "Bill Gates",
+    "net_worth_usd": 128000000000,
+    "country": "United States",
+    "industry": "Technology",
+    "company": "Microsoft",
+    "rank": 7,
+    "year": 2024
+  },
+  {
+    "external_id": "steve-ballmer",
+    "name": "Steve Ballmer",
+    "net_worth_usd": 121000000000,
+    "country": "United States",
+    "industry": "Technology",
+    "company": "Microsoft",
+    "rank": 8,
+    "year": 2024
+  },
+  {
+    "external_id": "mukesh-ambani",
+    "name": "Mukesh Ambani",
+    "net_worth_usd": 116000000000,
+    "country": "India",
+    "industry": "Diversified",
+    "company": "Reliance Industries",
+    "rank": 9,
+    "year": 2024
+  },
+  {
+    "external_id": "larry-page",
+    "name": "Larry Page",
+    "net_worth_usd": 114000000000,
+    "country": "United States",
+    "industry": "Technology",
+    "company": "Google",
+    "rank": 10,
+    "year": 2024
+  },
+  {
+    "external_id": "sergey-brin",
+    "name": "Sergey Brin",
+    "net_worth_usd": 110000000000,
+    "country": "United States",
+    "industry": "Technology",
+    "company": "Google",
+    "rank": 11,
+    "year": 2024
+  },
+  {
+    "external_id": "jensen-huang",
+    "name": "Jensen Huang",
+    "net_worth_usd": 91000000000,
+    "country": "United States",
+    "industry": "Technology",
+    "company": "NVIDIA",
+    "rank": 12,
+    "year": 2024
+  }
+]
