@@ -1,5 +1,10 @@
 # FairShare - Wealth & Tax Inequality Visualizer
 
+## Live Demo
+
+- **Frontend**: https://fairshare-frontend.vercel.app (replace with your URL)
+- **Backend API**: https://fairshare-api-ten.vercel.app/api
+
 ## The Problem
 
 People know inequality is bad but can't *feel* the scale of it.
@@ -36,14 +41,15 @@ FairShare pulls real public data (billionaire wealth, government budgets, occupa
 
 ```
 FairShare/
-├── FairShare_frontend/     # React 19 + Vite + Tailwind CSS 4
+├── FairShare_frontend/     # React 18 + Vite 5 + Tailwind CSS 3
 │   ├── src/
 │   │   ├── components/     # ComparisonBuilder, VisualizationCard
 │   │   ├── pages/          # HomePage, ComparePage, ExplorePage
 │   │   └── services/       # API client
 │
-├── backend/                # Express.js REST API
-│   └── src/
+├── backend/                # Express.js REST API (Vercel Serverless)
+│   ├── api/                # Serverless function entry point
+│   └── src/                # Local development server
 │       ├── routes/         # billionaires, occupations, budgets, comparisons, auth
 │       └── utils/          # Comparison calculation engine
 │
@@ -59,10 +65,10 @@ FairShare/
 
 | Layer | Technology |
 |-------|------------|
-| Frontend | React 19, Vite 8, Tailwind CSS 4, React Router 6, TanStack Query 5, D3.js 7 |
-| Backend | Node.js, Express 4, PostgreSQL (Neon), JWT Auth |
-| Data Pipeline | Node.js, node-fetch |
+| Frontend | React 18, Vite 5, Tailwind CSS 3, React Router 6, TanStack Query 5, D3.js 7 |
+| Backend | Node.js, Express 4, Vercel Serverless Functions |
 | Database | PostgreSQL (hosted on Neon) |
+| Hosting | Vercel (Frontend + Backend), Neon (Database) |
 
 ## Database Schema
 
@@ -79,14 +85,14 @@ FairShare/
 ### Public Endpoints
 
 ```
-GET  /api/billionaires          # List billionaires (with search, pagination)
-GET  /api/billionaires/:id      # Get single billionaire
+GET  /api/health            # Health check
+GET  /api/billionaires      # List billionaires (with search, pagination)
+GET  /api/billionaires/:id  # Get single billionaire
 
-GET  /api/occupations           # List occupations (filter by jurisdiction)
-GET  /api/occupations/:id       # Get single occupation
+GET  /api/occupations       # List occupations (filter by jurisdiction)
+GET  /api/occupations/:id   # Get single occupation
 
-GET  /api/budgets               # List budget items
-GET  /api/budgets/categories    # Get unique budget categories
+GET  /api/budgets           # List budget items
 
 POST /api/comparisons           # Create a new comparison
 GET  /api/comparisons/:slug     # Get comparison by share slug
@@ -96,9 +102,90 @@ POST /api/comparisons/calculate # Calculate without saving
 ### Auth Endpoints
 
 ```
-POST /api/auth/register         # Create account
-POST /api/auth/login            # Login, get JWT
-GET  /api/auth/me               # Get current user
+POST /api/auth/register     # Create account
+POST /api/auth/login        # Login, get JWT
+```
+
+## Deployment
+
+### Prerequisites
+- GitHub account
+- Vercel account
+- Neon account (for PostgreSQL)
+
+### 1. Database Setup (Neon)
+
+1. Create a new project at [neon.tech](https://neon.tech)
+2. Copy your connection string
+3. Run migrations locally:
+   ```bash
+   # Set DATABASE_URL in .env
+   npm run db:migrate
+   npm run db:seed
+   ```
+
+### 2. Backend Deployment (Vercel)
+
+1. Import repo to Vercel
+2. Set **Root Directory**: `backend`
+3. Set **Framework Preset**: Other
+4. Add environment variables:
+   ```
+   DATABASE_URL=your-neon-connection-string
+   JWT_SECRET=your-secret-key
+   ```
+5. Deploy
+
+### 3. Frontend Deployment (Vercel)
+
+1. Create another Vercel project from same repo
+2. Set **Root Directory**: `FairShare_frontend`
+3. Set **Framework Preset**: Vite
+4. Add environment variable:
+   ```
+   VITE_API_URL=https://your-backend.vercel.app/api
+   ```
+5. Deploy
+
+## Running Locally
+
+```bash
+# Clone the repo
+git clone https://github.com/mderoca/fairshare.git
+cd fairshare
+
+# Install dependencies
+cd FairShare_frontend && npm install
+cd ../backend && npm install
+cd ../data-pipeline && npm install
+
+# Set up environment
+cp .env.example .env
+# Edit .env with your DATABASE_URL
+
+# Run migrations and seed data
+npm run db:migrate
+npm run db:seed
+
+# Start development servers (from root)
+npm run dev
+
+# Frontend: http://localhost:5173
+# Backend:  http://localhost:3001
+```
+
+## Environment Variables
+
+### Backend (.env)
+```env
+DATABASE_URL=postgresql://user:pass@host/db?sslmode=require
+JWT_SECRET=your-secret-key
+PORT=3001
+```
+
+### Frontend (Vercel or .env.local)
+```env
+VITE_API_URL=https://your-backend.vercel.app/api
 ```
 
 ## Comparison Types
@@ -124,9 +211,6 @@ Calculate hypothetical tax revenue and what it could fund.
 **Example output:**
 > "Taxing Elon Musk at 40% would generate $130B CAD, enough to fund BC's Education budget for 15.3 years."
 
-### 3. Wealth vs Budget (Coming Soon)
-Compare wealth directly to government budget line items.
-
 ## Data Sources
 
 | Source | Data Type | Update Frequency |
@@ -136,40 +220,16 @@ Compare wealth directly to government budget line items.
 | BC Data Catalogue | Provincial budgets | Annual |
 | World Bank API | Global inequality metrics | Annual |
 
-## Running Locally
-
-```bash
-# Install dependencies
-npm install
-
-# Set up database (update .env with your PostgreSQL URL)
-npm run db:migrate
-npm run db:seed
-
-# Start development servers
-npm run dev
-
-# Frontend: http://localhost:5173
-# Backend:  http://localhost:3001
-```
-
-## Environment Variables
-
-```env
-DATABASE_URL=postgresql://user:pass@host/db
-PORT=3001
-JWT_SECRET=your-secret-key
-FRONTEND_URL=http://localhost:5173
-```
-
 ## Future Roadmap
 
-### Phase 1: Core Features (Current)
+### Phase 1: Core Features (Complete)
 - [x] Comparison builder UI
 - [x] Wealth vs salary calculations
 - [x] Shareable comparison links
 - [x] D3.js visualizations
 - [x] Explore data page
+- [x] Vercel deployment (frontend + backend)
+- [x] Neon PostgreSQL database
 
 ### Phase 2: Data Pipeline
 - [ ] Forbes RTB API integration (auto-fetch)
